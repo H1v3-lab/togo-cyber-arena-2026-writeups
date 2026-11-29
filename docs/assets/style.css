@@ -180,6 +180,7 @@ svg{display:block}
 .mb-r{font:500 11.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:4px 0}
 .mb.cap .mb-r{color:var(--gold-ink);background:var(--gold);padding:4px 7px;border-radius:5px}
 .mb-n{font:700 22px/1.15 var(--display);letter-spacing:-.02em;overflow-wrap:anywhere;flex:1}
+.mb-p{display:block;margin-top:6px;font:400 12.5px/1.3 var(--mono);letter-spacing:0;color:var(--muted)}
 .mb-l{display:flex;gap:6px}
 .lede a{border-bottom:2px solid var(--gold);transition:background .2s}
 .lede a:hover{background:var(--mark)}
