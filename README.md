@@ -1,7 +1,7 @@
 # arena.ctf.tg — Writeups · équipe **z3n_**
 
 Writeups de la Togo Cyber Arena 2026, rédigés par l'équipe z3n\_.
-89 challenges résolus documentés, classés par catégorie.
+100 challenges résolus documentés, classés par catégorie.
 
 ## Finale
 
@@ -126,14 +126,37 @@ Writeups de la Togo Cyber Arena 2026, rédigés par l'équipe z3n\_.
 ### blockchain (1)
 - [calldata-cache (présélection)](prequals/blockchain/calldata-cache.md)
 
-### crypto (4)
+### crypto (8)
 - [boazak--atike (présélection)](prequals/crypto/boazak--atike.md)
 - [boazak--bassar (présélection)](prequals/crypto/boazak--bassar.md)
 - [boazak--fufu (présélection)](prequals/crypto/boazak--fufu.md)
+- [boazak--tchoukoutou (présélection)](prequals/crypto/boazak--tchoukoutou.md)
 - [boazak--yeye (présélection)](prequals/crypto/boazak--yeye.md)
+- [glue-and-extend (présélection)](prequals/crypto/glue-and-extend.md)
+- [komisergio--kamina (présélection)](prequals/crypto/komisergio--kamina.md)
+- [komisergio--shallow (présélection)](prequals/crypto/komisergio--shallow.md)
+
+### forensics (1)
+- [json-sift (présélection)](prequals/forensics/json-sift.md)
+
+### hardware (2)
+- [firmware-blob (présélection)](prequals/hardware/firmware-blob.md)
+- [uart-capture (présélection)](prequals/hardware/uart-capture.md)
 
 ### misc (1)
 - [thierry8petstar--doublepeel (présélection)](prequals/misc/thierry8petstar--doublepeel.md)
 
+### ml (1)
+- [embedding-nn (présélection)](prequals/ml/embedding-nn.md)
+
+### mobile (1)
+- [native-xor (présélection)](prequals/mobile/native-xor.md)
+
 ### pwn (1)
 - [format-string-101 (présélection)](prequals/pwn/format-string-101.md)
+
+### stego (1)
+- [png-text-chunk (présélection)](prequals/stego/png-text-chunk.md)
+
+### web (1)
+- [flask-unsign (présélection)](prequals/web/flask-unsign.md)
