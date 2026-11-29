@@ -46,7 +46,7 @@ REPO_URL = "https://github.com/H1v3-lab/togo-cyber-arena-2026-writeups"
 MEMBERS = [
     {"name": "Dmod", "real": "Dominique-Savio SAKOI", "role": "Capitaine", "github": "https://github.com/H1v3-lab", "site": "https://links.sakoi-cyber.me/", "linkedin": "https://www.linkedin.com/in/dominique-savio-sakoi-b607b333a"},
     {"name": "SxY", "real": "Mawunyo Jean-Marie A. AYAYI", "role": "Membre", "github": "https://github.com/SYJohnm", "site": "", "linkedin": "https://www.linkedin.com/in/mawunyo-jean-marie-ayayi-ayayi-5ab78a2b4/"},
-    {"name": "L4dy_1n_bl4ck", "real": "Audrey BATCHATI", "role": "Membre", "github": "", "site": "", "linkedin": "https://www.linkedin.com/in/audrey-batchati-361b05266/"},
+    {"name": "L4dy_1n_bl4ck", "real": "Audrey BATCHATI", "role": "Membre", "github": "https://github.com/audy04", "site": "https://audy04.github.io/", "linkedin": "https://www.linkedin.com/in/audrey-batchati-361b05266/"},
     {"name": "3ch0", "real": "Loukouman KERIM", "role": "Membre", "github": "https://github.com/3ch02", "site": "https://3ch02.github.io/", "linkedin": "https://www.linkedin.com/in/loukouman-kerim"},
 ]
 HLJS = "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"
