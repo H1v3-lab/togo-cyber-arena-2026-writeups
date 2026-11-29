@@ -51,7 +51,7 @@ $$('[data-count]').forEach(function(el){
 
 /* ---- palette de commandes (toutes pages) ---- */
 var pal,palIn,palL,palSel=0,palRes=[];
-function score(e,toks){var h=(e.s+' '+e.c).toLowerCase(),sc=0;for(var i=0;i<toks.length;i++){var k=h.indexOf(toks[i]);if(k<0)return -1;sc+=k===0?0:(e.c===toks[i]?1:2+k/100)}return sc}
+function score(e,toks){var h=(e.s+' '+e.c+' '+(e.ph||'')).toLowerCase(),sc=0;for(var i=0;i<toks.length;i++){var k=h.indexOf(toks[i]);if(k<0)return -1;sc+=k===0?0:(e.c===toks[i]?1:2+k/100)}return sc}
 function hl(s,toks){var out=esc(s);toks.forEach(function(t){if(!t)return;var re=new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![^<]*>)','ig');out=out.replace(re,'<mark>$1</mark>')});return out}
 function palRender(){
  var q=palIn.value.trim().toLowerCase(),toks=q?q.split(/\s+/):[];
@@ -60,7 +60,7 @@ function palRender(){
  palRes=palRes.slice(0,40).map(function(x){return x.e});
  if(palSel>=palRes.length)palSel=Math.max(0,palRes.length-1);
  palL.innerHTML=palRes.length?palRes.map(function(e,i){
-  return '<a class="hu'+(i===palSel?' sel':'')+'" style="--h:'+(CATS[e.c]||0)+'" data-i="'+i+'" href="'+root+encodeURI(e.c+'/'+e.s)+'.html"><span class="t">'+hl(e.s,toks)+'</span><span class="g">'+esc(e.c)+'</span></a>'}).join('')
+  return '<a class="hu'+(i===palSel?' sel':'')+'" style="--h:'+(CATS[e.c]||0)+'" data-i="'+i+'" href="'+root+encodeURI(e.p||(e.c+'/'+e.s))+'.html"><span class="t">'+hl(e.s,toks)+'</span><span class="g">'+esc(e.c)+(e.ph?' · '+esc(e.ph):'')+'</span></a>'}).join('')
   :'<div class="none">Aucun writeup pour « '+esc(q)+' »</div>';
  var s=$('.sel',palL);if(s)s.scrollIntoView({block:'nearest'});
 }
@@ -100,6 +100,7 @@ if(inlineSearch){
    c.hidden=!ok;if(ok)n++;
   });
   secs.forEach(function(s){s.hidden=!$('.card:not([hidden])',s)});
+  $$('.phase').forEach(function(s){s.hidden=!$('.card:not([hidden])',s)});
   chips.forEach(function(b){var on=b.dataset.cat===cat;b.classList.toggle('on',on);if(b.hasAttribute('aria-pressed'))b.setAttribute('aria-pressed',on)});
   if(dist)dist.classList.toggle('has-on',!!cat);
   cnt.textContent=n===cards.length?n+' writeups':n+' / '+cards.length;

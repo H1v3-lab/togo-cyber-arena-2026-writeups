@@ -1,9 +1,9 @@
 # arena.ctf.tg — Writeups · équipe **z3n_**
 
 Writeups de la Togo Cyber Arena 2026, rédigés par l'équipe z3n\_.
-82 challenges résolus documentés, classés par catégorie.
+92 challenges résolus documentés, classés par catégorie.
 
-## Index
+## Finale
 
 ### ai (4)
 - [agent-tool-abuse](ai/agent-tool-abuse.md)
@@ -120,3 +120,27 @@ Writeups de la Togo Cyber Arena 2026, rédigés par l'équipe z3n\_.
 - [path-traversal-archive](web/path-traversal-archive.md)
 - [sqlite-union](web/sqlite-union.md)
 - [the-darknova--graphql-ast-alchemist](web/the-darknova--graphql-ast-alchemist.md)
+
+## Présélection
+
+### blockchain (1)
+- [calldata-cache (présélection)](prequals/blockchain/calldata-cache.md)
+
+### crypto (5)
+- [boazak--atike (présélection)](prequals/crypto/boazak--atike.md)
+- [boazak--bassar (présélection)](prequals/crypto/boazak--bassar.md)
+- [boazak--fufu (présélection)](prequals/crypto/boazak--fufu.md)
+- [boazak--yeye (présélection)](prequals/crypto/boazak--yeye.md)
+- [komisergio--shallow (présélection)](prequals/crypto/komisergio--shallow.md)
+
+### hardware (1)
+- [firmware-blob (présélection)](prequals/hardware/firmware-blob.md)
+
+### misc (1)
+- [thierry8petstar--doublepeel (présélection)](prequals/misc/thierry8petstar--doublepeel.md)
+
+### pwn (1)
+- [format-string-101 (présélection)](prequals/pwn/format-string-101.md)
+
+### stego (1)
+- [png-text-chunk (présélection)](prequals/stego/png-text-chunk.md)
