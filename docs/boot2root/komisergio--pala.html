@@ -263,7 +263,12 @@ curl -s -X POST http://127.0.0.1:2375/containers/&lt;id&gt;/start
 <li>Secrets : ne pas stocker les identifiants du portail dans un <code>.env</code> lisible par le web.</li>
 <li>Docker : jamais <code>2375</code> sans TLS/auth ; aucun utilisateur de service dans le groupe <code>docker</code>.</li>
 </ul><h2 id="script-joint">Script joint</h2><pre data-file="solve.py" data-href="komisergio--pala/solve.py"><code class="language-python">#!/usr/bin/env python3
+"""Solveur Pala
 
+Usage : python3 solve.py [host] [shop] [legacy] [ssh] [docker]
+Défauts : 127.0.0.1 19500 19501 19502 19503
+Sur l'instance (VPN) : python3 solve.py &lt;host&gt; 80 8080 22 2375
+"""
 import base64
 import http.cookiejar
 import json
