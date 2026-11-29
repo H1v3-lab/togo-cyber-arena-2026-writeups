@@ -1,0 +1,47 @@
+# Régénère le site (docs/, servi par GitHub Pages) dès qu'un writeup, un script joint ou le générateur change.
+# Les chiffres du site (nombre de challenges, catégories…) sont recalculés à chaque build.
+name: Build du site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.md"
+      - "scripts/**"
+      - "site/**"
+      - ".github/workflows/build-site.yml"
+      - "!docs/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install markdown
+      - name: Générer docs/
+        env:
+          WRITEUPS_REPO: ${{ github.workspace }}
+        run: python site/build-site.py
+      - name: Commit de docs/ si le site a changé
+        run: |
+          git add -A docs
+          if git diff --cached --quiet; then
+            echo "Site déjà à jour."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Site régénéré automatiquement"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main

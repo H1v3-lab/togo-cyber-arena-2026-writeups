@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Solveur Pala
 
-Usage : python3 solve.py [host] [shop] [legacy] [ssh] [docker]
-Défauts : 127.0.0.1 19500 19501 19502 19503
-Sur l'instance (VPN) : python3 solve.py <host> 80 8080 22 2375
-"""
 import base64
 import http.cookiejar
 import json
