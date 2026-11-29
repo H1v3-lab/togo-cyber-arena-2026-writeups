@@ -1,7 +1,7 @@
 # arena.ctf.tg — Writeups · équipe **z3n_**
 
 Writeups de la Togo Cyber Arena 2026, rédigés par l'équipe z3n\_.
-92 challenges résolus documentés, classés par catégorie.
+89 challenges résolus documentés, classés par catégorie.
 
 ## Finale
 
@@ -126,21 +126,14 @@ Writeups de la Togo Cyber Arena 2026, rédigés par l'équipe z3n\_.
 ### blockchain (1)
 - [calldata-cache (présélection)](prequals/blockchain/calldata-cache.md)
 
-### crypto (5)
+### crypto (4)
 - [boazak--atike (présélection)](prequals/crypto/boazak--atike.md)
 - [boazak--bassar (présélection)](prequals/crypto/boazak--bassar.md)
 - [boazak--fufu (présélection)](prequals/crypto/boazak--fufu.md)
 - [boazak--yeye (présélection)](prequals/crypto/boazak--yeye.md)
-- [komisergio--shallow (présélection)](prequals/crypto/komisergio--shallow.md)
-
-### hardware (1)
-- [firmware-blob (présélection)](prequals/hardware/firmware-blob.md)
 
 ### misc (1)
 - [thierry8petstar--doublepeel (présélection)](prequals/misc/thierry8petstar--doublepeel.md)
 
 ### pwn (1)
 - [format-string-101 (présélection)](prequals/pwn/format-string-101.md)
-
-### stego (1)
-- [png-text-chunk (présélection)](prequals/stego/png-text-chunk.md)
